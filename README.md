@@ -184,4 +184,4 @@ This project is licensed under the ISC License.
 
 ---
 
-**Developed with ❤️ and AI by Google Deepmind Team**
+**Developed with ❤️ Fixity Team**
